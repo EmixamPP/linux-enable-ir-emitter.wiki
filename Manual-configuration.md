@@ -1,4 +1,4 @@
-# `linux-enable-ir-emitter manual` command
+## `linux-enable-ir-emitter manual` command
 
 ```diff
 - Caution: any manual modification of this file may corrupt the program! You must therefore be very careful.
