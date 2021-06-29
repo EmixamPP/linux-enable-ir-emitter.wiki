@@ -1,4 +1,4 @@
-# Welcome to the linux-enable-ir-emitter wiki!
+## Welcome to the linux-enable-ir-emitter wiki!
 ### linux-enable-ir-emitter help 
 ```
 usage: linux-enable-ir-emitter [-h] [-p video_path] command [boot_status]
