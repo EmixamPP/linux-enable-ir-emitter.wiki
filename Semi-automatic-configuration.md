@@ -7,9 +7,10 @@ In order to use this command you have to follow this tutorial carefully :
 3. Execute `sudo linux-enable-ir-emitter full` and press enter. From now on, you have 45 seconds to complete the steps up to step 7 (don't worry, this is quite enough). 
 4. Go to this Windows settings panel : 
 ![](https://zupimages.net/up/21/26/uivg.png)
-5. Open the dialog and (push "Get started") run for a few seconds the recognition (press cancel for stop the recognition) 
+5. Open the dialog and (push "Get started") run for a few seconds the recognition (press cancel for stop the recognition).
 ![](https://zupimages.net/up/21/26/gluy.png)
 6. Reconnect the camera to the host OS : "Virtual Machine" -> "Removable Devices" -> "Camera" -> "Disconnect (Connect to host)".
-7. Go back to the terminal, wait until the end of the minute. A new message will appear and press enter again.
-8. Observe the ir emitter and answer the questions of the terminal.
-9. If all goes well, a configuration has been found and the terminal informs you what you can do.
+7. Go back to the terminal, wait until the end of the 45 secondes. A new message will appear and press enter again.
+8. Observe the infrared emitter and answer the questions of the terminal.
+9. If a configuration has been found, execute `linux-enable-ir-emitter quick` to finish the setup.
+10. If none were found, try everything again from the beginning by rereading all the steps. Feel free to open an issue if you need my help :smiley:. 
