@@ -11,9 +11,10 @@ positional arguments:
                           quick ir configuration
                           full ir configuration
                           manual ir configuration
-                          enable ir at boot
+                          enable ir at boot, required [boot_status]
                           try to trigger the ir emitter
-  boot_status           can be one of the following : enable, disable
+  boot_status           can be one of the following : enable, disable, status
+                          to specify the [command boot]
 
 optional arguments:
   -h, --help            show this help message and exit
