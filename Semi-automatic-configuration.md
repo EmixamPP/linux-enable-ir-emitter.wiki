@@ -9,7 +9,7 @@ Otherwise, please install the dependency wireshark :
   - `sudo apt install tshark` for Debian distro based.
   -  Otherwise install `wireshark` and it should work in any case.
 
-then execute `sudo bash installer.sh optional`.
+then clone this git and execute `sudo bash installer.sh optional`.
 
 ### You have to follow this tutorial carefully :
 1. Install VMWare free software [official link here](https://my.vmware.com/en/web/vmware/downloads/info/slug/desktop_end_user_computing/vmware_workstation_player/16_0#product_downloads) (for Arch distro based [folow this tuto](https://computingforgeeks.com/install-vmware-workstation-on-arch-linux-manjaro/)) (other virtualisation software may also be suitable but I will not be able to provide help) and a Windows 10 VM [official iso link here](https://www.microsoft.com/fr-fr/software-download/windows10).
