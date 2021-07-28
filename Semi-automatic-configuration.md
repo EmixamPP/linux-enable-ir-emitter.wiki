@@ -2,7 +2,7 @@
 Please, read the entire tutorial before you start.
 
 ### Dependency requierement 
-If you used the [AUR package](https://aur.archlinux.org/packages/linux-enable-ir-emitter/), please install the optional `python-pyshark` dependency.
+If you use the [AUR package](https://aur.archlinux.org/packages/linux-enable-ir-emitter/), please install the optional `python-pyshark` dependency.
 
 Otherwise, please install the dependency wireshark :
   - `sudo dnf install wireshark-cli` for Fedora distro based.
