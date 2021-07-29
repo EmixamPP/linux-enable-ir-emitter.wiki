@@ -4,7 +4,7 @@
 - Caution: any manual modification of this file may corrupt the program! You must therefore be very careful.
 ```
 
-A `.yalm` file is opened in the nano editor.\
+A `.yaml` file is opened in the nano editor.\
 If a configuration has already been saved, you can view or modify it.\
 Otherwise you can write it yourself using the following structure, e.g. with my configuration: 
 ```
