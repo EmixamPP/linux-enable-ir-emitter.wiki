@@ -2,14 +2,12 @@
 Please, read the entire tutorial before you start.
 
 ### Dependency requierement 
-If you use the [AUR package](https://aur.archlinux.org/packages/linux-enable-ir-emitter/) (Arch distro based), please install the optional `python-pyshark` dependency.
+  - For Arch distro based, install `python-pyshark`.
+  - For Fedora distro based, install `python3-pyshark` and `wireshark-cli`.
+  - For Debian distro based, install `tshark` then clone this git and execute `sudo bash installer.sh optional`.
+  - Otherwise install `wireshark` then clone this git and execute `sudo bash installer.sh optional`.
 
-Otherwise, please install the dependency wireshark :
-  - `sudo dnf install wireshark-cli` for Fedora distro based.
-  - `sudo apt install tshark` for Debian distro based.
-  -  Otherwise install `wireshark` and it should work in any case.
-
-then clone this git and execute `sudo bash installer.sh optional`.
+The dependency will be uninstalled if `sudo bash installer.sh uninstall` is executed.
 
 ### You have to follow this tutorial carefully :
 1. Install VMWare free software [official link here](https://my.vmware.com/en/web/vmware/downloads/info/slug/desktop_end_user_computing/vmware_workstation_player/16_0#product_downloads) (for Arch distro based [folow this tuto](https://computingforgeeks.com/install-vmware-workstation-on-arch-linux-manjaro/)) (other virtualisation software may also be suitable but I will not be able to provide help) and a Windows 10 VM [official iso link here](https://www.microsoft.com/fr-fr/software-download/windows10).
