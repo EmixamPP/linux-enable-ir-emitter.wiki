@@ -5,7 +5,7 @@ Please, read the entire tutorial before you start.
   - For Arch distro based, install `python-pyshark`.
   - For Fedora distro based, install `python3-pyshark` and `wireshark-cli`.
   - For Debian distro based, install `tshark` then clone this git and execute `sudo bash installer.sh optional`.
-  - Otherwise install `wireshark` then clone this git and execute `sudo bash installer.sh optional`.
+  - Otherwise install `wireshark` then clone this git and execute `sudo bash installer.sh optional`. (It should work for any distro)
 
 The dependency will be uninstalled if `sudo bash installer.sh uninstall` is executed.
 
