@@ -1,22 +1,22 @@
 ### linux-enable-ir-emitter usage 
 ```
-usage: linux-enable-ir-emitter [-h] [-p video_path] command [boot_status]
+usage: linux-enable-ir-emitter [-h] [-V] [-p video_path] {run,quick,full,manual,boot,test,fix} ...
 
 Provides support for infrared cameras.
 
 positional arguments:
-  command               can be one of the following : run, quick, full, manual, boot, test :
-                          run the actual config
-                          quick ir configuration
-                          full ir configuration
-                          manual ir configuration
-                          enable ir at boot, required [boot_status]
-                          try to trigger the ir emitter
-  boot_status           can be one of the following : enable, disable, status
-                          to specify the [command boot]
+  {run,quick,full,manual,boot,test,fix}
+    run                 run the actual config
+    quick               quick ir configuration
+    full                full ir configuration
+    manual              manual ir configuration
+    boot                enable ir at boot
+    test                try to trigger the ir emitter
+    fix                 fix well know problems
 
 optional arguments:
   -h, --help            show this help message and exit
+  -V, --version         show program's version number and exit
   -p video_path, --video_path video_path
                         specify the path to the infrared camera, by default is '/dev/video2'
 ```
