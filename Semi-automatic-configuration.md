@@ -20,5 +20,5 @@ The dependency will be uninstalled if `sudo bash installer.sh uninstall` is exec
 6. Reconnect the camera to the host OS : "Virtual Machine" -> "Removable Devices" -> "Camera" -> "Disconnect (Connect to host)".
 7. Go back to the terminal, wait until the end of the 45 secondes. A new message will appear and press enter again.
 8. Observe the infrared emitter and answer the questions of the terminal.
-9. If a configuration has been found, execute `linux-enable-ir-emitter quick` to finish the setup.
+9. If a configuration has been found, execute `sudo linux-enable-ir-emitter boot enable` to enable your infrared emitter at boot.
 10. If none were found, try everything again from the beginning by rereading all the steps. Feel free to open an issue if you need my help :smiley:. 
