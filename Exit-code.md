@@ -1,5 +1,5 @@
 not yet implemented in the lastest release
-## Error code meaning
+## Exit code meaning
 
 * SUCCESS 0 
 * FAILURE 1 : read stderr output for more information
