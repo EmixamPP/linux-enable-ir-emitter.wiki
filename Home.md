@@ -25,3 +25,4 @@ optional arguments:
 * the `linux-enable-ir-emitter full` command : see the [Semi-automatic configuration page](https://github.com/EmixamPP/linux-enable-ir-emitter/wiki/Semi-automatic-configuration)
 * the `linux-enable-ir-emitter manual` command : see the [Manual configuration page](https://github.com/EmixamPP/linux-enable-ir-emitter/wiki/Manual-configuration)
 * understand how to configure the infrared emitter yourself : see the [Manual configuration page](https://github.com/EmixamPP/linux-enable-ir-emitter/wiki/Manual-configuration)
+* exit code meaning : see the [Exit code page](https://github.com/EmixamPP/linux-enable-ir-emitter/wiki/Exit-code)
