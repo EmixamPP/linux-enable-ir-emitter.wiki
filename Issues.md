@@ -2,7 +2,7 @@
 * If you had used chicony-ir-toggle before: execute `linux-enable-ir-emitter fix chicony`
 * If the config file is corrupted: execute `linux-enable-ir-emitter fix config`
 
-## The `sudo linux-enable-ir-emitter configuration` command failed. 
+## The `sudo linux-enable-ir-emitter configuration` command failed
 Open an issue with these information:
 - your linux distro
 - if you use an other device for the following command (-d option), specify which /dev/videoX is it.  
