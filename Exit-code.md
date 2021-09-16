@@ -2,7 +2,7 @@ not yet implemented in the lastest release
 ## Exit code meaning
 
 * SUCCESS 0 
-* FAILURE 1 : read stderr output for more information
-* FILE_DESCRIPTOR_ERROR 2 : check the --p option or your running processes
-* MISSING_DEPENDENCY 3 : pyshark python module is missing || no file editor configured
-* PERMISSION_DENIED 126 : execute with root privilege
+* FAILURE 1 : read the displayed logs output for more information
+* FILE_DESCRIPTOR_ERROR 126 : check the -d option or your running processes
+* MISSING_DEPENDENCY 3 : no file editor configured
+* ROOT_REQUIRED 2 : execute with root privilege
