@@ -22,6 +22,7 @@ optional arguments:
 ```
 
 ### In this wiki you can find help for :
+* Solve common issues or open a new issue : please see the [Issues page](https://github.com/EmixamPP/linux-enable-ir-emitter/wiki/Issues)
 * the `linux-enable-ir-emitter full` command : see the [Semi-automatic configuration page](https://github.com/EmixamPP/linux-enable-ir-emitter/wiki/Semi-automatic-configuration)
 * the `linux-enable-ir-emitter manual` command : see the [Manual configuration page](https://github.com/EmixamPP/linux-enable-ir-emitter/wiki/Manual-configuration)
 * understand how to configure the infrared emitter yourself : see the [Manual configuration page](https://github.com/EmixamPP/linux-enable-ir-emitter/wiki/Manual-configuration)
