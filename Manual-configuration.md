@@ -26,8 +26,7 @@ _videoPath: /dev/video2
 
 ## Manual setting up : How to determine the values to put in the file
 1. Run the command `lsusb` to find your camera bus and write it down for later (step 6).
-2. List your camera path with `v4l2-ctl --list-devices` and try to find the ir camera (greyscale image), e.g. with `ffplay /dev/videoX` (ffmpeg package).
-When you have found the path (/dev/videoX) corresponding to the ir camera, write it down later (step 10).
+2. When you have found the path /dev/videoX corresponding to the ir camera (greyscale images), write it down later (step 10).
 3. Install Windows in a VM and allow Windows access to the camera. (Dual boot can also do the trick, but it is less practical)
 4. Install Wireshark on your distro (or on Windows).
 5. Run the command `sudo modprobe usbmon` to allow Wireshark to observe the bus and start it with sudo : `sudo wireshark`.
