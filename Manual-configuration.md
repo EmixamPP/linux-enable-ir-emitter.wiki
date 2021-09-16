@@ -10,17 +10,17 @@ Otherwise you can write it yourself using the following structure, e.g. with my 
 ```
 !!python/object:sources.IrConfiguration.IrConfiguration
 _data:
-- '0x1'
-- '0x3'
-- '0x2'
-- '0x0'
-- '0x0'
-- '0x0'
-- '0x0'
-- '0x0'
-- '0x0'
-_selector: '0x6' 
-_unit: '0xe'
+- 1
+- 3
+- 3
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+_selector: 6
+_unit: 14
 _videoPath: /dev/video2
 ```
 
