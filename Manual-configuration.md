@@ -37,7 +37,7 @@ _videoPath: /dev/video2
 * the two first hexadecimal symbol of wValue (0x..) 
 * the two first hexadecimal (convert the decimal value to hex if it is not displayed) symbol of wIndex (0x..) 
 * for the data fragment : once every two integers add a space with a '0x' beforwe the two together (0x.. 0x.. ...)
-10. Execute 'linux-enable-ir-emitter manual' : modify the dummy file with your information (all value in hexadecimal with quotes).
+10. Execute 'linux-enable-ir-emitter manual' : modify the dummy file with your information (hexadecimal value with quotes or convert them in decimal).
 11. Disconnect the camera from the vm and run `linux-enable-ir-emitter run`.
 12. If you don't have an error code, execute `linux-enable-ir-emitter test` and observe the ir blaster to see if it flashes
 13. If not go back to step 8 to test the next entry.
