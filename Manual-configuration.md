@@ -1,7 +1,7 @@
 ## `linux-enable-ir-emitter manual` command
 
 ```diff
-- Caution: any manual modification of this file may corrupt the program! You must therefore be very careful.
+- Any manual modification of this file may corrupt the program! You must therefore be very careful.
 ```
 
 A `.yaml` file is opened in the nano editor.\
