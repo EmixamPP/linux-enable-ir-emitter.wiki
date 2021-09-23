@@ -6,7 +6,7 @@
 Open an issue with these information:
 - your linux distro
 - if you use an other device for the following command (-d option), specify which /dev/videoX is it.  
-- the output of `linux-enable-ir-emitter configuration --verbose` (in a markdown spoiler please)
+- the output of `linux-enable-ir-emitter --verbose configuration`  (in a markdown spoiler please)
 - the ouput of `lsusb`
 - the ouput of `v4l2-ctl --list-devices`
 - the ouput of `v4l2-ctl -d /dev/videoX --list-formats-ext` (replace /dev/videoX with your device, and in a markdown spoiler please)
