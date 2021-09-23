@@ -1,4 +1,3 @@
-not yet implemented in the lastest release
 ## Exit code meaning
 
 * SUCCESS 0 
