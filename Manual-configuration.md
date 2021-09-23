@@ -9,7 +9,7 @@ If a configuration has already been saved, you can view or modify it.\
 Otherwise you can write it yourself using the following structure, e.g. with my configuration: 
 ```
 !!python/object:sources.IrConfiguration.IrConfiguration
-_data:
+_control:
 - 0x01
 - 0x03
 - 0x03
@@ -21,7 +21,7 @@ _data:
 - 0x00
 _selector: 0x6
 _unit: 0x0e
-_videoPath: /dev/video2
+_device: /dev/video2
 ```
 
 ## Manual setting up : How to determine the values to put in the file
