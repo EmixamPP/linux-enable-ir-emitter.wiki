@@ -8,7 +8,7 @@ A `.yaml` file is opened in the nano editor.\
 If a configuration has already been saved, you can view or modify it.\
 Otherwise you can write it yourself using the following structure, e.g. with my configuration: 
 ```
-!!python/object:sources.IrConfiguration.IrConfiguration
+!!python/object:IrConfiguration.IrConfiguration
 _control:
 - 0x01
 - 0x03
