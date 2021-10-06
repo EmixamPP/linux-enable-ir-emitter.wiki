@@ -17,3 +17,6 @@ Open an issue with these information:
 - the output of `linux-enable-ir-emitter boot status`
 - the output of `journalctl -xeu linux-enable-ir-emitter.service` (in a markdown spoiler please)
 - specify if possible when the problem occurred 
+
+## OpenCV Warning
+These warnings are not "serious", to disable them: you need to add the line `export OPENCV_LOG_LEVEL=ERROR` to your home `.bashrc` file (for example).
