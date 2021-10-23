@@ -5,13 +5,13 @@
 
 ### linux-enable-ir-emitter usage 
 ```
-usage: linux-enable-ir-emitter [-h] [-d device] [-v] [-V] {run,configure,manual,boot,test,fix} ...
+usage: linux-enable-ir-emitter [-h] [-v] [-V] {run,configure,manual,boot,test,fix} ...
 
 Provides support for infrared cameras.
 
 positional arguments:
   {run,configure,manual,boot,test,fix}
-    run                 apply the actual configuration
+    run                 apply the driver
     configure           automatic ir configuration
     manual              manual ir configuration
     boot                enable ir at boot
@@ -20,23 +20,23 @@ positional arguments:
 
 optional arguments:
   -h, --help            show this help message and exit
-  -d device, --device device
-                        specify your infrared camera '/dev/videoX', by default is '/dev/video2'
   -v, --verbose         print verbose information
   -V, --version         show version information and exit
 ```
 ```
-usage: linux-enable-ir-emitter configure [-h] [--limit X]
+usage: linux-enable-ir-emitter configure [-h] [-d device] [-l k]
 
 optional arguments:
-  -h, --help  show this help message and exit
-  -l k, --limit k   After k negative answer the configurator will skip the pattern, by default is 5
+  -h, --help            show this help message and exit
+  -d device, --device device
+                        specify your infrared camera '/dev/videoX', by default is '/dev/video2'
+  -l k, --limit k       after k negative answer the pattern will be skiped, by default is 5. Use 256 for unlimited
 ```
 ```
-usage: linux-enable-ir-emitter fix [-h] {config,chicony}
+usage: linux-enable-ir-emitter fix [-h] {driver,chicony}
 
 positional arguments:
-  {config,chicony}  specify the target to fix: {reset the config, uninstall chicony-ir-toggle}
+  {driver,chicony}  specify the target to fix: {reset the driver, uninstall chicony-ir-toggle}
 
 optional arguments:
   -h, --help        show this help message and exit
