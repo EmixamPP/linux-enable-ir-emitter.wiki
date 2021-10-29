@@ -38,6 +38,7 @@ KERNEL=="video2", SYMLINK="video2", TAG+="systemd"
 Execute `sudo linux-enable-ir-emitter boot enable`
 </details>
 Otherwise : open an issue with these information:
+
 - your distro
 - the output of `linux-enable-ir-emitter boot status`
 - the output of `journalctl -xeu linux-enable-ir-emitter.service` (in a markdown spoiler please)
