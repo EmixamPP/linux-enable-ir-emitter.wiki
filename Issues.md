@@ -1,6 +1,7 @@
 ## Resolve commun issues
 * If you had used chicony-ir-toggle before: execute `linux-enable-ir-emitter fix chicony`
 * If the driver file is corrupted: execute `linux-enable-ir-emitter fix driver`
+* `linux-enable-ir-emitter` does not support version of python3 < 3.6.2, please update it. (but opencv-python and pyyaml dependencies may be stricter on this point)
 
 ## The `sudo linux-enable-ir-emitter configuration` command failed
 Open an issue using the "Configuration has failed" template.
