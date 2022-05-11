@@ -11,3 +11,10 @@ Open an issue using the "Does not work at boot" template.
 
 ## OpenCV Warning
 These warnings are not "serious", to disable them: you need to add the line `export OPENCV_LOG_LEVEL=ERROR` to your home `.bashrc` file (for example).
+
+## Uninstall chicony-ir-toggle
+```shell
+rm -f /usr/local/bin/chicony-ir-toggle
+rm -f /lib/udev/rules.d/99-ir-led.rules
+rm -f /lib/systemd/system-sleep/ir-led.s
+```
