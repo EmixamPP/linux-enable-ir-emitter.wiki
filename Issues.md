@@ -1,6 +1,6 @@
 ## Common issues
 * If you used chicony-ir-toggle : unsinstall instruction [here](https://github.com/EmixamPP/linux-enable-ir-emitter/wiki/Issues#uninstall-chicony-ir-toggle)
-* If the driver file is corrupted: execute `linux-enable-ir-emitter fix driver`
+* If the driver file is corrupted : execute `linux-enable-ir-emitter fix driver`
 * linux-enable-ir-emitter does not support version of `python3 < 3.6.2`, please update it. (but opencv-python and pyyaml dependencies may be stricter on this point)
 
 ## The `linux-enable-ir-emitter configuration` command failed
