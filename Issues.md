@@ -11,7 +11,7 @@ Open an issue using the "Does not work at boot" template.
 
 ## Uninstall chicony-ir-toggle
 ```shell
-sudo rm -f /usr/local/bin/chicony-ir-toggle
-sudo rm -f /lib/udev/rules.d/99-ir-led.rules
-sudo rm -f /lib/systemd/system-sleep/ir-led.s
+sudo rm /usr/local/bin/chicony-ir-toggle
+sudo rm /lib/udev/rules.d/99-ir-led.rules
+sudo rm /lib/systemd/system-sleep/ir-led.s
 ```
