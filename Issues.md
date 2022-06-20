@@ -5,8 +5,13 @@
 ## The `linux-enable-ir-emitter configuration` command failed
 Open an issue using the "Configuration has failed" template.
 
-## The ir emitter do not work at boot or the `linux-enable-ir-emitter boot enable` command failed
+If you had the error : "Impossible to reset the control.", please provide the debug information displayed after the message.
+
+## The ir emitter do not work at boot or error with the systemd/udev boot service.
 Open an issue using the "Does not work at boot" template.
+
+## Other bugs
+Open an issue using the "Bug report" template.
 
 ## Uninstall chicony-ir-toggle
 ```shell
