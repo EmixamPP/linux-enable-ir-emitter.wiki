@@ -1,6 +1,6 @@
 ## Common issues
 * If you used chicony-ir-toggle : uninstall instruction [here](https://github.com/EmixamPP/linux-enable-ir-emitter/wiki/Issues#uninstall-chicony-ir-toggle)
-* linux-enable-ir-emitter does not support version of `python3 < 3.6.2`, `opencv < 3.4.6` and `g++ < 5.5.0`, please update it.
+* linux-enable-ir-emitter does not support version of `python3 < 3.6.2` and `opencv < 3.4.6`, please update it. And requires C++17 standard libraries. 
 
 ## The `linux-enable-ir-emitter configuration` command failed
 Open an issue using the "Configuration has failed" template.
