@@ -1,17 +1,23 @@
 ## Common issues
 * If you used chicony-ir-toggle : uninstall instruction [here](https://github.com/EmixamPP/linux-enable-ir-emitter/wiki/Issues#uninstall-chicony-ir-toggle)
-* linux-enable-ir-emitter does not support version of `python3 < 3.6.2` and `opencv < 3.4.6`, please update it. And requires C++17 standard libraries. 
+* linux-enable-ir-emitter does not support version of `python3 < 3.6.2`
+* linux-enable-ir-emitter does not support version of `opencv < 3.4.6`
+* linux-enable-ir-emitter requires C++17 standard libraries
+* For Arch distro based `fmt` is required
+* `video4linux` (v4l) kernel API is required 
 
-## The `linux-enable-ir-emitter configuration` command failed
+## The configuration has failed
 Open an issue using the "Configuration has failed" template.
 
-If you had the error : "Impossible to reset the control.", please provide the debug information displayed after the message.
+## The emitter does not work after successful configuration.
+Open an issue using the "Emitter does not work after successful configuration" template.
 
-## The ir emitter do not work at boot or error with the systemd/udev boot service.
-Open an issue using the "Does not work at boot" template.
+## Error with the systemd or udev boot service
+Open an issue using the "Emitter does not work after successful configuration" template.
 
 ## Other bugs
 Open an issue using the "Bug report" template.
+
 
 ## Uninstall chicony-ir-toggle
 ```shell
