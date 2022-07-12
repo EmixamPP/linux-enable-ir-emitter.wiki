@@ -23,12 +23,10 @@ options:
                         specify the infrared camera, by default is '/dev/video2'
 ```
 ```
-usage: linux-enable-ir-emitter [-d device] configure [-h] [-l k]
+usage: linux-enable-ir-emitter configure [-h] [-l k]
 
 optional arguments:
   -h, --help            show this help message and exit
-  -d device, --device device
-                        specify your infrared camera '/dev/videoX', by default is '/dev/video2'
   -l k, --limit k       after k negative answer the pattern will be skiped, by default is 5. Use 256 for unlimited
 ```
 ```
