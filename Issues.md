@@ -9,8 +9,9 @@
 ## The configuration has failed
 Open an issue using the "Configuration has failed" template.
 
-## The emitter does not work after successful configuration.
-Open an issue using the "Emitter does not work after successful configuration" template.
+## The emitter does not work after successful configuration or after update.
+1. Execute `sudo linux-enable-ir-emitter boot enable`
+2. If 1. does not fix the problem, open an issue using the "Emitter does not work after successful configuration" template.
 
 ## Error with the systemd or udev boot service
 Open an issue using the "Emitter does not work after successful configuration" template.
