@@ -1,6 +1,7 @@
 ### In this wiki you can find help for :
 * Solve common issues or open a new issue : please consult the [Issues page](https://github.com/EmixamPP/linux-enable-ir-emitter/wiki/Issues)
 * Exit code meaning : see the [Exit code page](https://github.com/EmixamPP/linux-enable-ir-emitter/wiki/Exit-code)
+* Command line usage : see below 
 
 ### linux-enable-ir-emitter usage 
 ```
