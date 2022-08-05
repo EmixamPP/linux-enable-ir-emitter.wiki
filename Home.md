@@ -1,9 +1,10 @@
 ### Flash info
 ```diff
 - The PPA repository (.deb package) curently has a build issue on some older versions of the distributions. This will be fixed in the next release.
-+ The .deb package (i.e. PPA folder) needs contribution to make it cleaner.
-+ I'm looking for a Launchpad package maintainer. If you have the skills, feel free to volunteer. Thank you in advance.
 ```
+* The .deb package (i.e. PPA folder) needs contribution to make it cleaner.
+* I'm looking for a Launchpad package maintainer. If you have the skills, feel free to volunteer. Thank you in advance.
+
 
 ### In this wiki you can find help for :
 * Solve common issues or open a new issue : please consult the [Issues page](https://github.com/EmixamPP/linux-enable-ir-emitter/wiki/Issues)
