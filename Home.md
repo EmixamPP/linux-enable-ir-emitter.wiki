@@ -1,5 +1,5 @@
-### Flash info
-* 🟥 The PPA repository (.deb package) curently has a build issue on some older versions of the distributions. This will be fixed in the next release. 
+### News
+* 🟥 The PPA repository (.deb package) currently has a build issue on some older versions of the distributions. This will be fixed in the next release. 
 * 🟨 The .deb package (i.e. PPA folder) needs contribution to make it cleaner.
 * 🟨 I'm looking for a Launchpad package maintainer. If you have the skills, feel free to volunteer. Thank you in advance.
 
