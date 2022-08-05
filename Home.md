@@ -1,5 +1,5 @@
 ### Flash info
-```diff
+* ```diff
 - The PPA repository (.deb package) curently has a build issue on some older versions of the distributions. This will be fixed in the next release.
 ```
 * The .deb package (i.e. PPA folder) needs contribution to make it cleaner.
