@@ -4,7 +4,7 @@
 * linux-enable-ir-emitter does not support version of `opencv < 3.4.6`
 * linux-enable-ir-emitter requires `C++17` standard libraries
 * For Arch distro based `fmt` is required
-* `video4linux` (v4l) kernel API is required (I think, but may be could it work without)
+* `video4linux` (v4l) kernel API is required
 
 ## The configuration has failed
 Open an issue using the "Configuration has failed" template.
