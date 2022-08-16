@@ -1,7 +1,7 @@
 ## Requirements
 * If you used chicony-ir-toggle : uninstall instruction [here](https://github.com/EmixamPP/linux-enable-ir-emitter/wiki/Issues#uninstall-chicony-ir-toggle)
 * linux-enable-ir-emitter does not support version of `python3 < 3.6.2`
-* linux-enable-ir-emitter does not support version of `opencv < 3.4.6`
+* linux-enable-ir-emitter does not support version of `opencv < 3.4.4`
 * linux-enable-ir-emitter requires `C++17` standard libraries
 * For Arch distro based `fmt` is required
 * `video4linux` (v4l) kernel API is required
