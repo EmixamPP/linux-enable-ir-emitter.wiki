@@ -6,7 +6,7 @@
 * For Arch distro based `fmt` is apparently required
 * `video4linux` (v4l) kernel API is required
 
-## The configuration has failed
+## The configuration has failed or does not end (*but not due to missing library or exception thrown*)
 Open an issue using the "Configuration has failed" template.
 
 ## The emitter does not work after successful configuration or after update.
