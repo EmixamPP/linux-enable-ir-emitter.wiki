@@ -1,5 +1,6 @@
 ### News
-* 🟨 I'm looking for a Launchpad package maintainer. If you have the skills, feel free to volunteer. Thank you in advance.
+🟨 The .deb package (i.e. PPA folder) needs contribution to make it cleaner.\
+🟨 I'm looking for a Launchpad package maintainer. If you have the skills, feel free to volunteer. Thank you in advance.
 
 
 ### In this wiki you can find help for
