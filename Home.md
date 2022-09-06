@@ -1,7 +1,7 @@
 ### News
-🟨 The .deb package (i.e. PPA folder) needs contribution to make it cleaner.\
-🟨 I'm looking for a Launchpad package maintainer. If you have the skills, feel free to volunteer. Thank you in advance.
-
+:red_square: Custom device currently does not work for all ditro repositories. Please use the bash installation script instead.\
+:orange_square: The .deb package (i.e. PPA folder) needs contribution to make it cleaner.\
+:orange_square: I'm looking for a Launchpad package maintainer. If you have the skills, feel free to volunteer. Thank you in advance.
 
 ### In this wiki you can find help for
 * Solve common issues or open a new issue : please consult the [Issues page](https://github.com/EmixamPP/linux-enable-ir-emitter/wiki/Issues)
