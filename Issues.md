@@ -1,5 +1,5 @@
 ## Requirements
-* If you used chicony-ir-toggle, please remove it (manual uninstallation instruction below)
+* If you used chicony-ir-toggle, please remove it (manual uninstallation instructions below)
 * linux-enable-ir-emitter does not support version of `python3 < 3.6.2`
 * linux-enable-ir-emitter does not support version of `opencv < 3.4.4`
 * linux-enable-ir-emitter requires `C++17` and `C11` standard libraries
