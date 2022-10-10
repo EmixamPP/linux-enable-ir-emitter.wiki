@@ -1,5 +1,4 @@
 ### News
-:red_square: Custom device currently does not work for all ditro repositories. Please use the bash installation script instead.\
 :orange_square: The .deb package (i.e. PPA folder) needs contribution to make it cleaner.\
 :orange_square: I'm looking for a Launchpad package maintainer. If you have the skills, feel free to volunteer. Thank you in advance.
 
