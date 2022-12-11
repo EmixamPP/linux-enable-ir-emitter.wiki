@@ -7,6 +7,13 @@
 * For Arch distro based `fmt`, `jsoncpp`, `vtk` are apparently required (probably missing dependencies of opencv)
 
 ## The configuration has failed or does not end (*but not due to missing library*)
+If you had the message `INFO: Please keep this debug in case of issue` at the end, please follow these instructions first:
+1. Note the next line, i.e. `DEBUG: unit: X, selector: X, control: X`, it will be requested in the issue
+2. Shutdown your computer
+3. Remove the AC adapter and if possible the battery
+4. Wait one minute
+5. Boot
+
 Open an issue using the "Configuration has failed" template.
 
 ## The emitter does not work after successful configuration or after update.
