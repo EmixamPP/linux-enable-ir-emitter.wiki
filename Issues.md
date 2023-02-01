@@ -18,8 +18,9 @@ If you had the message `INFO: Please keep this debug in case of issue`, please f
 Open an issue using the "Configuration has failed" template.
 
 ## The emitter does not work after successful configuration or after update.
-1. Execute `sudo linux-enable-ir-emitter boot enable`
-2. If 1. does not fix the problem, open an issue using the "Emitter does not work after successful configuration" template.
+1. If you use Howdy, be sure it uses the camera that you configured (/dev/video2 by default).
+2. Execute `sudo linux-enable-ir-emitter boot enable`.
+3. If 1. does not fix the problem, open an issue using the "Emitter does not work after successful configuration" template.
 
 ## Error with the systemd or udev boot service
 Open an issue using the "Emitter does not work after successful configuration" template.
