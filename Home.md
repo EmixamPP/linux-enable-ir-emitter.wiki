@@ -1,7 +1,3 @@
-### News
-:orange_square: The .deb package (i.e. PPA folder) needs contribution to make it cleaner.\
-:orange_square: I'm looking for a Launchpad package maintainer. If you have the skills, feel free to volunteer. Thank you in advance.
-
 ### In this wiki you can find help for
 * Solve common issues or open a new issue : please consult the [Issues page](https://github.com/EmixamPP/linux-enable-ir-emitter/wiki/Issues)
 * Exit code meaning : see the [Exit code page](https://github.com/EmixamPP/linux-enable-ir-emitter/wiki/Exit-code)
