@@ -5,7 +5,7 @@
 * linux-enable-ir-emitter requires `C++17` and `C11` standard libraries
 * linux-enable-ir-emitter requires `video4linux` (v4l) kernel API
 * linux-enable-ir-emitter requires `systemd`
-* For Arch distro based `jsoncpp`, `hdf5` are apparently required (probably missing dependencies)
+* For Arch distro based `jsoncpp`, `hdf5` are apparently required (OpenCV missing dependencies)
 
 ## The configuration has failed or does not end (*but not due to missing library*)
 If you had the message `INFO: Please keep this debug in case of issue`, please follow these instructions first:
