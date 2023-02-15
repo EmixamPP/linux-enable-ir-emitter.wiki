@@ -5,6 +5,7 @@
 * `systemd`
 
 ## Manual build requirements
+* `meson`
 * `opencv >= 3.4.4`
 * at least `C++17` and `C11` standard libraries
 * For Arch distro based `fmt`, `jsoncpp`, `vtk`, `glew`, `hdf5` are apparently required (OpenCV missing dependencies)
