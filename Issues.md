@@ -1,11 +1,5 @@
 ## Requirements
-* If you used chicony-ir-toggle, please remove it (manual uninstallation instructions below)
-* linux-enable-ir-emitter does not support version of `python3 < 3.6.2`
-* linux-enable-ir-emitter does not support version of `opencv < 3.4.4`
-* linux-enable-ir-emitter requires `C++17` and `C11` standard libraries
-* linux-enable-ir-emitter requires `video4linux` (v4l) kernel API
-* linux-enable-ir-emitter requires `systemd`
-* For Arch distro based `jsoncpp`, `hdf5` are apparently required (OpenCV missing dependencies)
+See [Requirements wiki page](https://github.com/EmixamPP/linux-enable-ir-emitter/wiki/Requirements)
 
 ## The configuration has failed or does not end (*but not due to missing library*)
 If you had the message `INFO: Please keep this debug in case of issue`, please follow these instructions first:
