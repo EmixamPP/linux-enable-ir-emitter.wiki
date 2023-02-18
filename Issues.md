@@ -1,4 +1,4 @@
-## Requirements
+## System, manual build and hardware requirements
 See [Requirements wiki page](https://github.com/EmixamPP/linux-enable-ir-emitter/wiki/Requirements)
 
 ## The configuration has failed 
