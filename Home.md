@@ -1,6 +1,6 @@
 ### In this wiki you can find help for
 * Solve common issues or open a new issue : [Issues page](https://github.com/EmixamPP/linux-enable-ir-emitter/wiki/Issues)
-* System and manual build requirements: [Requirements page](https://github.com/EmixamPP/linux-enable-ir-emitter/wiki/Requirements)
+* System, manual build and hardware requirements: [Requirements page](https://github.com/EmixamPP/linux-enable-ir-emitter/wiki/Requirements)
 * Exit code meaning : [Exit code page](https://github.com/EmixamPP/linux-enable-ir-emitter/wiki/Exit-code)
 * Command line usage : see below 
 
