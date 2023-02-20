@@ -25,11 +25,14 @@ options:
                         specify the infrared camera, by default is '/dev/video2'
 ```
 ```
-usage: linux-enable-ir-emitter configure [-h] [-l k]
+usage: linux-enable-ir-emitter configure [-h] [-e <count>] [-l <count>]
 
-optional arguments:
+options:
   -h, --help            show this help message and exit
-  -l k, --limit k       after k negative answer the pattern will be skiped, by default is 5. Use 256 for unlimited
+  -e <count>, --emitters <count>
+                        the number of emitters on the device, by default is 1
+  -l <count>, --limit <count>
+                        the number of negative answer before the pattern is skiped, by default is 5. Use 256 for unlimited
 ```
 ```
 usage: linux-enable-ir-emitter boot [-h] {enable,disable,status}
