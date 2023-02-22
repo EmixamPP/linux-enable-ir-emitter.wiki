@@ -5,10 +5,9 @@
 * `systemd` as service manager
 
 ## Manual build requirements
-* `meson`
-* `opencv >= 3.4.4`
-* at least `C++17` and `C11` standard libraries
-* For Arch distro based `fmt`, `jsoncpp`, `vtk`, `glew`, `hdf5` are apparently required (OpenCV missing dependencies)
+* `meson >= 0.63.0`
+* `cmake`
+* `C++17` standard libraries
 
 ## Hardware requirements
 * An infrared camera with at least one emitter.
