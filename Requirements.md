@@ -8,7 +8,7 @@
 ## Manual build requirements
 * `meson >= 0.63.0`
 * `cmake`
-* `C++17` standard libraries
+* `C++17` and `C++11` standard libraries
 
 ## Hardware requirements
 * An infrared camera with at least one emitter.
