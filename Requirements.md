@@ -3,6 +3,7 @@
 * `python3 >= 3.6.2`
 * `video4linux` as video capture devices framework
 * `systemd` as service manager
+* `glibc`, `libstdc++`, `libgcc`, `zlib`
 
 ## Manual build requirements
 * `meson >= 0.63.0`
