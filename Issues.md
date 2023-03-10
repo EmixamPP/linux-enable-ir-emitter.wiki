@@ -1,3 +1,5 @@
+### Please, first, ensure that you have the last version. Compare the [last release](https://github.com/EmixamPP/linux-enable-ir-emitter/releases/latest) with `linux-enable-ir-emitter -V`
+
 ## System, manual build and hardware requirements
 See [Requirements wiki page](https://github.com/EmixamPP/linux-enable-ir-emitter/wiki/Requirements)
 
