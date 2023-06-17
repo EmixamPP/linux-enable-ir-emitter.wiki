@@ -7,7 +7,7 @@
 
 ## Manual build requirements
 * `meson >= 0.63.0`
-* `cmake`
+* `cmake` (for `opencv`)
 
 ## Hardware requirements
 * An infrared camera with at least one emitter.
