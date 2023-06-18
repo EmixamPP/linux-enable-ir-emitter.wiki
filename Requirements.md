@@ -2,7 +2,7 @@
 * if you used chicony-ir-toggle, please remove it (manual uninstallation instructions below)
 * `python3 >= 3.6.2`
 * `video4linux` as video capture devices framework
-* `systemd` as service manager
+* `systemd` or `openrc` as service manager
 * `glibc`, `libstdc++`, `libgcc`, `zlib`
 
 ## Manual build requirements
