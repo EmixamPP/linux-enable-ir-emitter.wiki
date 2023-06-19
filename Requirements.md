@@ -7,6 +7,8 @@
 
 ## Manual build requirements
 * `meson >= 0.63.0`
+* `gcc-c++`
+* `libstdc++-devel`
 
 ## Hardware requirements
 * An infrared camera with at least one emitter.
