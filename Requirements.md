@@ -12,4 +12,4 @@
 
 ## Hardware requirements
 * An infrared camera with at least one emitter.
-* A camera compatible with the UVC standard. Typically, it has to be a USB camera. (laptop camera are mostly USB)
+* A camera compatible with the UVC standard. Typically, it has to be a USB camera (laptop camera are mostly USB).
