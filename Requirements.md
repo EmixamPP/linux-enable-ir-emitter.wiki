@@ -7,6 +7,7 @@
 
 ## Manual build requirements
 * `meson >= 0.63.0`
+* `ninja-build`
 * `gcc-c++`
 * `libstdc++-devel`
 
