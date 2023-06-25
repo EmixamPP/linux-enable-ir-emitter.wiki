@@ -7,7 +7,7 @@
 
 ## Manual build requirements
 * `meson >= 0.63.0`, `ninja-build`, `pkg-config`, `cmake` (only if you build opencv)
-* `gcc-c++`, `libstdc++-devel`
+* `g++`, `libstdc++-devel`
 *  `curl`
 
 ## Hardware requirements
